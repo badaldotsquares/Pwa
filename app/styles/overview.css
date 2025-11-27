@@ -1,0 +1,85 @@
+/* Dashboard.css */
+
+.dashboard-container {
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    min-height: 100vh;
+  }
+  
+  .dashboard-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  
+  .cards-container {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 2rem;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin-bottom: 0.3rem;
+  }
+  
+  .card-value {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    font-weight: 600;
+  }
+  
+  .card-icon {
+    background-color: #e8f4fd;
+    border-radius: 50%;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .icon {
+    font-size: 1.5rem;
+    color: #3498db;
+  }
+  
+  .card-footer {
+    margin-top: 1.2rem;
+    font-size: 0.95rem;
+    color: #27ae60;
+  }
+  
+  .card-footer span {
+    color: #7f8c8d;
+    margin-left: 5px;
+  }
+  .chart{
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }

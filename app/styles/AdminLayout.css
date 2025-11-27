@@ -1,0 +1,19 @@
+.body-class{
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+    overflow: hidden;
+}
+.children-div{
+    margin-left: 0px;
+    padding-top: 60px;
+    overflow: auto;
+    flex: 1;
+    padding: 20px;
+    height: 100vh;
+}
+.sidebar-div{
+    display: flex;
+    flex: 1;
+    height: 100vh;
+}
